@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Calibri, "Segoe UI", Arial, sans-serif; background: #dfe5ea; color: #1d2a36; line-height: 1.5; padding: 24px 12px; }
+main { max-width: 800px; margin: auto; background: #fff; padding: 40px; border-top: 10px solid #1f4e79; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 24px; }
+h1 { font-family: Georgia, serif; font-size: 2.4rem; color: #1f4e79; letter-spacing: 2px; }
+.photo { width: 140px; height: 140px; border: 2px dashed #8a9bab; flex-shrink: 0; object-fit: cover; }
+h2 { font-size: 1.1rem; background: #1f4e79; color: #fff; padding: 6px 12px; margin: 24px 0 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 7px 12px; border-bottom: 1px solid #d5dde5; }
+th { width: 34%; font-weight: 600; }
+p { padding: 0 12px; }
+.signature { margin: 56px 0 0 auto; width: 260px; border-top: 1px solid #1d2a36; text-align: center; padding-top: 4px; }
+.position { padding: 0; }
+.certify { margin-top: 28px; }
+
+@media (max-width: 560px) {
+  main { padding: 20px; }
+  header { flex-direction: column-reverse; }
+  th, td { display: block; width: 100%; }
+  th { border: 0; padding-bottom: 0; }
+}
+@media print {
+  body { background: #fff; padding: 0; }
+  main { padding: 20px; }
+  h2 { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
